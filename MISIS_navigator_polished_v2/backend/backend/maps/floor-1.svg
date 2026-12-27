@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" id="floor-1" version="1.1">
+  <defs id="defs27" />
+  <title id="title1">Корпус Б — −1 этаж</title>
+  <desc id="desc1">Схема −1 этажа корпуса Б.</desc>
+  <g id="background">
+    <rect width="900" height="1200" fill="none" id="map-background" x="-900" y="-1200" transform="scale(-1)" />
+  <path d="M 421.86795,980 H 378 V 742 H 220 v 138 h 5.32062 v -30 h 82.53033 v 50 H 220 v 5 h 87.85095 v 50 H 225.32062 V 925 H 220 v 99.9397 H 30.520561 V 978 H 178 v -58.97998 h -43.38956 l -1e-5,-95.93699 H 178 V 648 h 42 V 484 h 94 L 313.9,253.74068 H 208.73569 V 205 H 420.00036 L 420,253.74068 h 198.54177 v 78.26226 l 103.5454,0.3008 V 163.74068 h 73.23072 V 392 H 422 v 92 H 621 V 737 H 422 l -0.13204,86.02002 44.20247,0.063 1e-5,95.93699 h -44.20249 z" fill="#13263a" stroke="none" stroke-width="3" id="walkable-area-background" style="fill:#13263a;stroke:none" />
+    </g>
+  <g id="geometry">
+    <g id="geometry-object-2" transform="rotate(180,450,600)">
+      <rect x="279" y="463" width="199" height="253" fill="#21443f" id="geom-2-0" style="stroke:#587d96;stroke-opacity:1;stroke-width:3;stroke-dasharray:none" />
+    </g>
+    <g id="geometry-object-4-4" transform="rotate(180,394.6319,578.56135)">
+      <rect x="428" y="469" width="90" height="152" fill="#21443f" id="geom-4-0-8" />
+      <path d="m 458,571 v 50 H 428 V 469 h 30 v 50 m 30,0 v -50 h 30 v 152 h -30 v -50" fill="none" stroke="#587d96" stroke-width="2" id="geom-4-1-8" />
+      <path d="m 428,479 h 30" stroke="#497e72" stroke-opacity="0.35" id="geom-4-4" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,489 h 30" stroke="#497e72" stroke-opacity="0.35" id="path63" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,499 h 30" stroke="#497e72" stroke-opacity="0.35" id="path64" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,509 h 30" stroke="#497e72" stroke-opacity="0.35" id="path65" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,479 h 30" stroke="#497e72" stroke-opacity="0.35" id="path69" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,489 h 30" stroke="#497e72" stroke-opacity="0.35" id="path70" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,499 h 30" stroke="#497e72" stroke-opacity="0.35" id="path71" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,509 h 30" stroke="#497e72" stroke-opacity="0.35" id="path72" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,582 h 30" stroke="#497e72" stroke-opacity="0.35" id="path73" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,592 h 30" stroke="#497e72" stroke-opacity="0.35" id="path74" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,602 h 30" stroke="#497e72" stroke-opacity="0.35" id="path75" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 428,612 h 30" stroke="#497e72" stroke-opacity="0.35" id="path76" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,582 h 30" stroke="#497e72" stroke-opacity="0.35" id="path77" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,592 h 30" stroke="#497e72" stroke-opacity="0.35" id="path78" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,602 h 30" stroke="#497e72" stroke-opacity="0.35" id="path79" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 488,612 h 30" stroke="#497e72" stroke-opacity="0.35" id="path80" style="stroke:#497e72;stroke-opacity:0.1254902" />
+      <path d="m 458,475 h 30" stroke="#497e72" stroke-opacity="0.35" id="path81" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,485 h 30" stroke="#497e72" stroke-opacity="0.35" id="path82" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,495 h 30" stroke="#497e72" stroke-opacity="0.35" id="path83" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,505 h 30" stroke="#497e72" stroke-opacity="0.35" id="path84" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,586 h 30" stroke="#497e72" stroke-opacity="0.35" id="path85" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,596 h 30" stroke="#497e72" stroke-opacity="0.35" id="path86" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,606 h 30" stroke="#497e72" stroke-opacity="0.35" id="path87" style="stroke:#497e72;stroke-opacity:0.34901962" />
+      <path d="m 458,616 h 30" stroke="#497e72" stroke-opacity="0.35" id="path88" style="stroke:#497e72;stroke-opacity:0.34901962" />
+    </g>
+    <g id="geometry-object-5" transform="rotate(180,560.10306,250.75894)">
+      <rect x="505.58279" y="169.21414" width="195.95161" height="75.563065" fill="#21443f" id="geom-5-0" />
+      <path d="M 701.53442,244.77721 505,245 v -75.94369 l 196.53442,0.15783" fill="none" stroke="#587d96" stroke-width="2" id="geom-5-1" />
+      <path d="m 515.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="geom-5-8" style="stroke-width:1.00861" />
+      <path d="m 525.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path49" style="stroke-width:1.00861" />
+      <path d="m 535.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path50" style="stroke-width:1.00861" />
+      <path d="m 545.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path51" style="stroke-width:1.00861" />
+      <path d="m 555.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path52" style="stroke-width:1.00861" />
+      <path d="m 565.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path53" style="stroke-width:1.00861" />
+      <path d="m 575.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path54" style="stroke-width:1.00861" />
+      <path d="m 585.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path55" style="stroke-width:1.00861" />
+      <path d="m 595.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path56" style="stroke-width:1.00861" />
+      <path d="m 605.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path57" style="stroke-width:1.00861" />
+      <path d="m 615.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path58" style="stroke-width:1.00861" />
+      <path d="m 625.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path59" style="stroke-width:1.00861" />
+      <path d="m 635.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path121" style="stroke-width:1.00861" />
+      <path d="m 645.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path122" style="stroke-width:1.00861" />
+      <path d="m 655.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path123" style="stroke-width:1.00861" />
+      <path d="m 665.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path124" style="stroke-width:1.00861" />
+      <path d="m 675.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path125" style="stroke-width:1.00861" />
+      <path d="m 685.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path129" style="stroke-width:1.00861" />
+      <path d="m 695.50431,169 v 75.77721" stroke="#497e72" stroke-opacity="0.35" id="path130" style="stroke-width:1.00861" />
+    </g>
+    <g id="geometry-object-5-2-7" transform="translate(133.76134,150.6557)">
+      <rect x="524.83899" y="181.64804" width="62.857185" height="59.900337" fill="#21443f" id="geom-5-0-3-4" style="fill:#21443f;fill-opacity:0.410042" />
+      <path d="m 534.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="geom-5-8-2-2" style="stroke-width:1.00861" />
+      <path d="m 544.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="path90" style="stroke-width:1.00861" />
+      <path d="m 554.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="path91" style="stroke-width:1.00861" />
+      <path d="m 564.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="path29" style="stroke-width:1.00861" />
+      <path d="m 574.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="path32" style="stroke-width:1.00861" />
+      <path d="m 584.83268,181.64804 v 59.90034" stroke="#497e72" stroke-opacity="0.35" id="path35" style="stroke-width:1.00861" />
+    </g>
+    <g id="g41" transform="rotate(90,603.44232,348.81808)">
+      <rect x="510.14099" y="156.9425" width="76.786987" height="73.230728" fill="#21443f" id="rect35" style="fill:#21443f;fill-opacity:0.410042" />
+      <path d="m 526.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path36" style="stroke-width:1.00861" />
+      <path d="m 536.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path37" style="stroke-width:1.00861" />
+      <path d="m 546.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path38" style="stroke-width:1.00861" />
+      <path d="m 556.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path39" style="stroke-width:1.00861" />
+      <path d="m 566.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path40" style="stroke-width:1.00861" />
+      <path d="m 576.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path41" style="stroke-width:1.00861" />
+      <path d="m 516.83268,156.94251 0,73.23072" stroke="#497e72" stroke-opacity="0.35" id="path42" style="stroke-width:1.00861" />
+    </g>
+    <g id="geometry-object-3" transform="translate(-84.99964,126)">
+      <rect x="264.28888" y="2.2297289" width="240.71112" height="76.770271" fill="#21443f" id="geom-3-0" style="fill:#1c344b;fill-opacity:1;stroke:#587d96;stroke-width:2;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g id="g120" transform="translate(-224,-80)">
+      <path d="m 531.58578,1035 h -82 l -0.26516,-30 H 444 v -20 h 87.85095 z" style="fill:#25483f;fill-opacity:1;stroke:#587d96;stroke-width:2" id="path119-2" />
+    </g>
+    <g id="g119" transform="translate(-224,-80)">
+      <path d="m 531.58578,930 h -82 l -0.26516,30 H 444 v 20 h 87.85095 z" style="fill:#25483f;fill-opacity:1;stroke:#587d96;stroke-width:2" id="path119" />
+    </g>
+    <path d="M 421.86795,980 H 378 V 742 H 220 v 138 h 5.32062 v -30 h 82.53033 v 50 H 220 v 5 h 87.85095 v 50 H 225.32062 V 925 H 220 v 99.9397 H 30.520561 V 978 H 178 v -58.97998 h -43.38956 l -1e-5,-95.93699 H 178 V 648 h 42 V 484 h 94 L 313.9,253.74068 H 208.73569 V 205 H 420.00036 L 420,253.74068 h 198.54177 v 78.26226 l 103.5454,0.3008 V 163.74068 h 73.23072 V 392 H 422 v 92 H 621 V 737 H 422 l -0.13204,86.02002 44.20247,0.063 1e-5,95.93699 h -44.20249 z" fill="#13263a" stroke="#6e91ad" stroke-width="3" id="building-outline" style="fill:none" />
+    <g id="geometry-object-10-4-4" transform="matrix(-3.1573199,0,0,0.95831319,1460.6262,157.07669)" style="display:inline;stroke-width:0.999739;stroke-dasharray:none">
+      <rect x="315" y="745" width="13.999995" height="50.088009" fill="#21443f" id="geom-10-0-8-1" style="stroke-width:0.999739;stroke-dasharray:none" />
+      <path style="display:inline;fill:#21443f;fill-opacity:0.410042;stroke:#587d96;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21177,828.93698 v 14 H 283.0093 v -48 h 44.20247 v 14" id="path89-4-1" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-84.516897)" />
+    </g>
+    <g id="geometry-object-10-2" transform="matrix(-3.1573199,0,0,0.95831319,1460.6262,109.1397)" style="display:inline;stroke:#587d96;stroke-opacity:1">
+      <rect x="315" y="745" width="13.999998" height="50.022263" fill="#21443f" id="geom-10-0-3" style="stroke:none;stroke-opacity:1" />
+      <path style="fill:#21443f;fill-opacity:0.410042;stroke:#587d96;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21178,780 v 14 h -44.20247 v -48 h 44.20247 v 14" id="path89-3" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-33.516896)" />
+    </g>
+    <g id="geometry-object-10-4" transform="matrix(3.1573199,0,0,0.95831319,-860.44576,157.07669)" style="display:inline;stroke-width:0.999739;stroke-dasharray:none">
+      <rect x="315" y="745" width="13.999994" height="50.936401" fill="#21443f" id="geom-10-0-8" style="stroke-width:0.999739;stroke-dasharray:none" />
+      <path style="display:inline;fill:#21443f;fill-opacity:0.410042;stroke:#587d96;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21177,828.93698 v 14 H 283.0093 v -48 h 44.20247 v 14" id="path89-4" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-84.516897)" />
+    </g>
+    <g id="geometry-object-10" transform="matrix(3.1573199,0,0,0.95831319,-860.44577,109.1397)" style="display:inline;stroke:#587d96;stroke-opacity:1">
+      <rect x="315" y="745" width="13.999997" height="51" fill="#21443f" id="geom-10-0" style="stroke:none;stroke-opacity:1" />
+      <path style="fill:#21443f;fill-opacity:0.410042;stroke:#587d96;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21178,780 v 14 h -44.20247 v -48 h 44.20247 v 14" id="path89" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-33.516896)" />
+    </g>
+    <text x="498.2308" y="619.99335" font-size="17px" text-anchor="middle" font-family="Arial" fill="#dce8f4" id="label-6-4" style="font-size:26.6667px;text-align:start;text-anchor:start;white-space:pre;inline-size:127.306;display:inline" transform="translate(-40.330531,-1.9066677)" xml:space="preserve"><tspan x="498.2308" y="619.99335" id="tspan4"><tspan style="font-weight:500;font-family:Rubik,Arial,sans-serif;fill:#dce8f4;fill-opacity:0.93" id="tspan2">Гардероб</tspan></tspan></text>
+  </g>
+  <g id="labels" style="display:inline">
+    <text x="844.64221" y="336.99335" font-size="17px" text-anchor="middle" font-family="Arial" fill="#dce8f4" id="label-6-4-4" style="font-size:18.6667px;text-align:center;text-anchor:middle;white-space:pre;inline-size:109.1;display:inline;fill:#dce8f4;fill-opacity:0.8" transform="translate(-249.92074,29.977368)" xml:space="preserve"><tspan x="844.64221" y="336.99335" id="tspan5">В столовую</tspan></text>
+    <text x="844.64221" y="336.99335" font-size="17px" text-anchor="middle" font-family="Arial" fill="#dce8f4" id="label-6-4-4-6" style="font-size:18.6667px;text-align:center;text-anchor:middle;white-space:pre;inline-size:109.1;display:inline;fill:#dce8f4;fill-opacity:0.8" transform="translate(-737.47603,668.95423)" xml:space="preserve"><tspan x="844.64221" y="336.99335" id="tspan7">В корпус А</tspan></text>
+    <text x="299.50031" y="172.88786" font-size="17px" text-anchor="middle" font-family="Arial" fill="#dce8f4" id="label-3" style="display:inline"><tspan style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Rubik,Arial,sans-serif;fill:#dce8f4;fill-opacity:0.8" id="tspan6">Библиотека</tspan></text>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886792" id="g15" transform="translate(144.21124,835.02002)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6" style="fill:#82c9bf;fill-opacity:0.886792" />
+    </g>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886275" id="g13" transform="matrix(1.5,0,0,1.4999877,245.92547,857.00027)">
+      <path d="M 10,22 V 15 H 8 V 9 Q 8,8.17 8.59,7.59 9.18,7.01 10,7 h 4 Q 14.83,7 15.41,7.59 15.99,8.18 16,9 v 6 h -2 v 7 z M 12,6 Q 11.18,6 10.59,5.41 10,4.82 10,4 10,3.17 10.59,2.59 11.18,2.01 12,2 12.82,1.99 13.41,2.59 14,3.19 14,4 14,4.82 13.41,5.41 12.82,6 12,6 Z" id="path1" style="fill:#82c9bf;fill-opacity:0.886275" />
+    </g>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886275" id="g14" transform="matrix(1.5,0,0,1.4999877,245.92547,912.00027)">
+      <path d="M 10,22 V 16 H 7 L 10.05,8.3 Q 10.3,7.7 10.83,7.35 11.36,7 12,7 12.64,7 13.18,7.35 13.72,7.7 13.95,8.3 L 17,16 h -3 v 6 z M 10.59,5.41 Q 10,4.82 10,4 10,3.17 10.59,2.59 11.18,2.01 12,2 12.82,1.99 13.41,2.59 14,3.19 14,4 14,4.82 13.41,5.41 12.82,6 12,6 11.18,6 10.59,5.41 Z" id="path1-2" style="fill:#82c9bf;fill-opacity:0.886275" />
+    </g>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886792" id="g15-7" transform="translate(144.21124,883.42653)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6-9" style="fill:#82c9bf;fill-opacity:0.886792" />
+    </g>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886792" id="g15-7-3" transform="translate(431.9692,883.02002)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6-9-1" style="fill:#82c9bf;fill-opacity:0.886792" />
+    </g>
+    <g style="display:inline;fill:#82c9bf;fill-opacity:0.886792" id="g15-7-3-3" transform="translate(431.96919,835.02002)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6-9-1-4" style="fill:#82c9bf;fill-opacity:0.886792" />
+    </g>
+  </g>
+  </svg>

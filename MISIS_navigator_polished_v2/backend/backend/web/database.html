@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Данные · МИСИС</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/database.css">
+  <script type="module" src="/assets/database.js"></script>
+</head>
+<body>
+  <header><a href="/">← Карта корпуса Б</a><h1>Данные навигатора</h1><p id="connections">Проверяем подключение…</p></header>
+  <p id="message" role="status" aria-live="polite"></p>
+  <main>
+    <section>
+      <h2>Заметки к аудиториям · SQL</h2>
+      <form id="note-form">
+        <label>Аудитория<select id="note-room" required></select></label>
+        <label>Заголовок<input id="note-title" maxlength="120" required></label>
+        <label>Текст<textarea id="note-text" maxlength="4000" rows="3"></textarea></label>
+        <label>Приоритет<input id="note-priority" type="number" min="1" max="5" value="1" required></label>
+        <div class="actions"><button id="note-submit">Добавить заметку</button><button id="note-cancel" type="button" class="secondary" hidden>Отменить редактирование</button></div>
+      </form>
+      <div id="notes" class="items"></div>
+    </section>
+    <section>
+      <h2>Сохранённые маршруты · Redis</h2>
+      <p>Создайте маршрут, чтобы быстро открыть его на карте.</p>
+      <form id="saved-form">
+        <label>Название<input id="saved-name" maxlength="120" required></label>
+        <label>Откуда<select id="saved-from" required></select></label>
+        <label>Куда<select id="saved-to" required></select></label>
+        <label>Переход между этажами<select id="saved-mode"><option value="stairs">По лестнице</option><option value="elevator">На лифте</option></select></label>
+        <button id="saved-submit">Сохранить маршрут</button>
+      </form>
+      <div class="actions"><label>Сортировка<select id="saved-order"><option value="newest">Сначала новые</option><option value="oldest">Сначала старые</option></select></label><button id="saved-refresh" class="secondary" type="button">Обновить</button></div>
+      <p id="saved-stats"></p>
+      <div id="saved-list" class="items"></div>
+    </section>
+    <section class="wide">
+      <h2>SQL-запросы</h2>
+      <form id="report-form" class="inline">
+        <label>Запрос<select id="report-name"><option value="where">WHERE по трём таблицам</option><option value="subquery">Вложенный SELECT</option><option value="join">JOIN</option><option value="aggregation">Агрегация по этажам</option></select></label>
+        <label>Этаж<select id="report-floor"></select></label>
+        <label>Тип объекта<select id="report-category"><option value="room">Аудитория</option><option value="stairs">Лестница</option><option value="elevator">Лифт</option><option value="library">Библиотека</option><option value="cloakroom">Гардероб</option><option value="entrance">Вход</option></select></label>
+        <button>Выполнить</button>
+      </form>
+      <p>Этаж используется в WHERE, SELECT и JOIN. Тип объекта — в WHERE. Агрегация показывает все этажи.</p>
+      <pre id="report-sql"></pre><div id="report-result" class="table-scroll"></div>
+    </section>
+    <section class="wide">
+      <div class="actions"><h2>Журнал изменений заметок</h2><button id="audit-refresh" type="button" class="secondary">Обновить</button></div>
+      <p>Триггер базы записывает добавление, изменение и удаление. Показаны последние 100 событий. Кнопка «Приоритет через процедуру» работает в PostgreSQL.</p>
+      <div id="audit" class="table-scroll"></div>
+    </section>
+  </main>
+</body>
+</html>

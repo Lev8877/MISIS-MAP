@@ -1,0 +1,62 @@
+{
+  "-1": {
+    "imageUrl": "/maps/floor-1.svg",
+    "width": 900,
+    "height": 1200
+  },
+  "1": {
+    "imageUrl": "/maps/floor1.svg",
+    "width": 900,
+    "height": 1280
+  },
+  "2": {
+    "imageUrl": "/maps/floor2.svg",
+    "width": 800,
+    "height": 1280
+  },
+  "3": {
+    "imageUrl": "/maps/floor3.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "4": {
+    "imageUrl": "/maps/floor4.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "5": {
+    "imageUrl": "/maps/floor5.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "6": {
+    "imageUrl": "/maps/floor6.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "7": {
+    "imageUrl": "/maps/floor7.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "8": {
+    "imageUrl": "/maps/floor8.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "9": {
+    "imageUrl": "/maps/floor9.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "10": {
+    "imageUrl": "/maps/floor10.svg",
+    "width": 1200,
+    "height": 480
+  },
+  "11": {
+    "imageUrl": "/maps/floor11.svg",
+    "width": 1200,
+    "height": 480
+  }
+}

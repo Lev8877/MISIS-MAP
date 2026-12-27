@@ -1,0 +1,211 @@
+
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1626" />
+
+    <title>МИСИС — Навигатор</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="app-header">
+
+        <div class="brand">
+            <div class="brand-icon">М</div>
+
+            <div class="brand-text">
+                <h1>МИСИС</h1>
+                <span>Навигатор университета</span>
+            </div>
+        </div>
+
+        <span class="building-label">
+            Корпус Б
+        </span>
+
+    </header>
+
+    <main class="app-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <section class="navigation-panel">
+
+                <h2>Построить маршрут</h2>
+
+                <div class="navigation-field">
+                    <label for="from-select-search">
+                        Откуда
+                    </label>
+
+                    <select id="from-select" disabled></select>
+                </div>
+
+                <div class="swap-row">
+                    <button id="swap-locations"
+                            type="button"
+                            title="Поменять точки местами"
+                            aria-label="Поменять точки местами"
+                            disabled>
+                        ⇅
+                    </button>
+                </div>
+
+                <div class="navigation-field">
+                    <label for="to-select-search">
+                        Куда
+                    </label>
+
+                    <select id="to-select" disabled></select>
+                </div>
+
+                <div class="navigation-field">
+                    <label for="route-mode">
+                        Переход между этажами
+                    </label>
+
+                    <select id="route-mode" disabled>
+                        <option value="auto">Автоматически</option>
+                        <option value="stairs">По лестнице</option>
+                        <option value="elevator">На лифте</option>
+                    </select>
+                </div>
+
+                <button id="build-route"
+                        type="button"
+                        disabled>
+                    Построить маршрут
+                </button>
+
+                <p id="status-message" role="status" hidden></p>
+
+            </section>
+
+            <!-- ROUTE DETAILS -->
+
+            <section class="route-panel" hidden>
+
+                <div class="section-header">
+
+                    <h2>Ваш маршрут</h2>
+
+                    <button id="clear-route"
+                            type="button"
+                            disabled>
+                        Сбросить
+                    </button>
+
+                </div>
+
+                <ol id="route-info" aria-label="Шаги маршрута"></ol>
+
+            </section>
+
+        </aside>
+
+        <!-- MAP AREA -->
+
+        <section class="map-panel">
+
+            <div class="map-header">
+                <h2 id="floor-label">Карта корпуса</h2>
+                <span class="map-hint" id="map-help">Колесо — масштаб · Двойной клик — сброс</span>
+            </div>
+
+            <div class="map-workspace">
+
+                <div id="map-container">
+
+                    <svg id="map"
+                         class="map-scene"
+                         preserveAspectRatio="xMidYMid meet"
+                         role="group" tabindex="0" aria-label="Карта корпуса" aria-describedby="map-help"
+                         viewBox="0 0 800 440">
+
+                        <image
+                            id="floor-image"
+                            x="0"
+                            y="0"
+                            width="800"
+                            height="440"
+                        />
+
+                        <g id="route"></g>
+                        <g id="markers"></g>
+
+                    </svg>
+
+                </div>
+
+                <!-- MAP TOOLBAR -->
+
+                <div class="map-toolbar">
+
+                    <select id="floor-select"
+                            aria-label="Этаж"
+                            hidden>
+                    </select>
+
+                    <div id="floor-buttons"
+                         aria-label="Выбор этажа">
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+            <!-- MAP LEGEND -->
+
+            <div class="map-footer">
+
+                <div class="map-legend">
+
+                    <span>
+                        <i class="legend-marker start"></i>
+                        Начало
+                    </span>
+
+                    <span>
+                        <i class="legend-marker path"></i>
+                        Маршрут
+                    </span>
+
+                    <span>
+                        <i class="legend-marker transition"></i>
+                        Переход
+                    </span>
+
+                    <span>
+                        <i class="legend-marker destination"></i>
+                        Цель
+                    </span>
+
+                </div>
+
+                <details class="debug-panel">
+                    <summary>Координаты</summary>
+                    <p id="coordinates">X: — | Y: — | Z: —</p>
+                </details>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+erDiagram
+    floors ||--o{ rooms : contains
+    room_types ||--o{ rooms : describes
+    floors ||--o{ graph_nodes : contains
+    rooms o|--o| graph_nodes : entrance
+    graph_nodes ||--o{ graph_edges : node_from
+    graph_nodes ||--o{ graph_edges : node_to
+    rooms ||--o{ room_notes : has
+
+    floors {
+        int id PK
+        string building
+        int number
+        string name
+        string plan_url
+    }
+    room_types {
+        int id PK
+        string name UK
+        string category
+    }
+    rooms {
+        int id PK
+        int floor_id FK
+        int room_type_id FK
+        string number UK
+        string name
+        float area
+        int capacity
+    }
+    graph_nodes {
+        int id PK
+        string code UK
+        int floor_id FK
+        int room_id FK,UK
+        float x
+        float y
+        string description
+    }
+    graph_edges {
+        int id PK
+        int node_from_id FK
+        int node_to_id FK
+        float length_meters
+        string edge_type
+    }
+    room_notes {
+        int id PK
+        int room_id FK
+        string title
+        string text
+        int priority
+    }
+    note_audit {
+        int id PK
+        int note_id
+        string action
+        string old_title
+        string new_title
+        string old_text
+        string new_text
+        int old_priority
+        int new_priority
+        datetime changed_at
+    }

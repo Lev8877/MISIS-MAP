@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" id="floor6" version="1.1">
+  <defs id="defs75"/>
+  <title id="title1">Корпус Б — 6 этаж</title>
+  <desc id="desc1">Схема 6 этажа корпуса Б.</desc>
+  <g id="background">
+    <rect width="1200" height="480" fill="#f5f8fc" id="map-background" x="0" y="0"/>
+  </g>
+  <g id="geometry">
+    <g id="geometry-object-5-2-7-1" transform="rotate(180,445.80946,185.81168)">
+      <rect x="489.96432" y="137.26408" width="91.804497" height="33.159275" fill="#dbefe7" id="geom-5-0-3-4-9" style="fill:#dbefe7;fill-opacity:1"/>
+      <path d="m 500.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="geom-5-8-2-2-8" style="stroke-width:1.00861"/>
+      <path d="m 510.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="path92" style="stroke-width:1.00861"/>
+      <path d="m 520.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="path93" style="stroke-width:1.00861"/>
+      <path d="m 530.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="path94" style="stroke-width:1.00861"/>
+      <path d="m 540.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="path95" style="stroke-width:1.00861"/>
+      <path d="m 550.44702,137.26409 v 32.35927" stroke="#769c8d" stroke-opacity="0.35" id="path96" style="stroke-width:1.00861"/>
+      <rect x="489.96432" y="105.67852" width="91.804497" height="30.294289" fill="#dbefe7" id="rect96" style="fill:#dbefe7;fill-opacity:1"/>
+      <rect x="550.95135" y="135.97281" width="30.817467" height="1.291275" fill="#dbefe7" id="rect97" style="fill:#dbefe7;fill-opacity:1"/>
+      <path d="M 497.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path97" style="stroke-width:1.00861"/>
+      <path d="M 507.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path98" style="stroke-width:1.00861"/>
+      <path d="M 517.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path99" style="stroke-width:1.00861"/>
+      <path d="M 527.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path100" style="stroke-width:1.00861"/>
+      <path d="M 537.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path101" style="stroke-width:1.00861"/>
+      <path d="M 547.44702,105.26409 V 135.8794" stroke="#769c8d" stroke-opacity="0.35" id="path102" style="stroke-width:1.00861"/>
+      <path d="m 357.84916,286.73706 h 29.813" fill="none" stroke="#728095" stroke-width="1.6" id="geom-3-1-3" transform="rotate(180,424.07566,185.81168)"/>
+      <path d="m 357.84916,290.28436 h 29.813" fill="none" stroke="#728095" stroke-width="1.6" id="path75" transform="rotate(180,424.07566,185.81168)"/>
+    </g>
+    <g id="geometry-object-10-4-4" transform="matrix(-2.525496,0,0,0.76637074,1095.0097,-320.24739)" style="display:inline;stroke-width:0.999739;stroke-dasharray:none">
+      <rect x="315" y="745" width="13.999995" height="50.088009" fill="#dbefe7" id="geom-10-0-8-1" style="stroke-width:0.999739;stroke-dasharray:none"/>
+      <path style="display:inline;fill:#dbefe7;fill-opacity:0.410042;stroke:#6c8598;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21177,828.93698 v 14 H 283.0093 v -48 h 44.20247 v 14" id="path89-4-1" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-84.516897)"/>
+    </g>
+    <g id="geometry-object-10-2" transform="matrix(-2.525496,0,0,0.76637074,1095.0097,-358.58298)" style="display:inline;stroke:#6c8598;stroke-opacity:1">
+      <rect x="315" y="745" width="13.999998" height="50.022263" fill="#dbefe7" id="geom-10-0-3" style="stroke:none;stroke-opacity:1"/>
+      <path style="fill:#dbefe7;fill-opacity:0.410042;stroke:#6c8598;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21178,780 v 14 h -44.20247 v -48 h 44.20247 v 14" id="path89-3" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-33.516896)"/>
+    </g>
+    <g id="geometry-object-10-4" transform="matrix(2.525496,0,0,0.76637074,-755.59891,-320.24738)" style="display:inline;stroke-width:0.999739;stroke-dasharray:none">
+      <rect x="315" y="745" width="13.999994" height="50.936401" fill="#dbefe7" id="geom-10-0-8" style="stroke-width:0.999739;stroke-dasharray:none"/>
+      <path style="display:inline;fill:#dbefe7;fill-opacity:0.410042;stroke:#6c8598;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21177,828.93698 v 14 H 283.0093 v -48 h 44.20247 v 14" id="path89-4" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-84.516897)"/>
+    </g>
+    <g id="geometry-object-10-7" transform="matrix(2.525496,0,0,0.76637074,-755.59892,-358.58298)" style="display:inline;stroke:#6c8598;stroke-opacity:1">
+      <rect x="315" y="745" width="13.999997" height="51" fill="#dbefe7" id="geom-10-0-4" style="stroke:none;stroke-opacity:1"/>
+      <path style="fill:#dbefe7;fill-opacity:0.410042;stroke:#6c8598;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 327.21178,780 v 14 h -44.20247 v -48 h 44.20247 v 14" id="path89" transform="matrix(0.31672432,0,0,1.0435002,225.36407,-33.516896)"/>
+    </g>
+    <g id="geometry-object-1">
+      <path d="M 111,201.2 H 75.416503 L 76.430017,26 H 163.01351 L 162,201.2 h -37" fill="none" stroke="#728095" stroke-width="1.6" id="geom-1-1" style="fill:#edf3fc;fill-opacity:1"/>
+    </g>
+    <g id="geometry-object-2">
+      <path d="M 205,201.2 H 162 V 26 h 91 v 175.2 h -34" fill="none" stroke="#728095" stroke-width="1.6" id="geom-2-1" style="fill:#edf3fc;fill-opacity:1"/>
+    </g>
+    <g id="geometry-object-3" transform="translate(43.467595)">
+      <rect x="388" y="202" width="54" height="94" fill="#f6eddc" id="geom-3-0" style="fill:#e8faf1;fill-opacity:1"/>
+      <path d="m 401,296 h -13 v -94 h 54 v 94 h -27" fill="none" stroke="#728095" stroke-width="1.6" id="geom-3-1"/>
+    </g>
+    <g id="geometry-object-4" transform="translate(43.467595)">
+      <rect x="442.33783" y="202" width="53.66217" height="94" fill="#f6eddc" id="geom-4-0" style="fill:#e8faf1;fill-opacity:1"/>
+      <path d="m 474,296 h -32 v -94 h 54 v 94 h -8" fill="none" stroke="#728095" stroke-width="1.6" id="geom-4-1"/>
+    </g>
+    <g id="geometry-object-5" transform="translate(43.467595)">
+      <rect x="496" y="202" width="62" height="94" fill="#edf3fc" id="geom-5-0"/>
+      <path d="m 535,296 h -39 v -94 h 62 v 94 h -9" fill="none" stroke="#728095" stroke-width="1.6" id="geom-5-1"/>
+    </g>
+    <g id="geometry-object-6" transform="translate(43.467595)">
+      <rect x="558" y="202" width="39" height="94" fill="#f6eddc" id="geom-6-0" style="fill:#edf3fc;fill-opacity:1"/>
+      <path d="m 575,296 h -17 v -94 h 44 v 94 h -13" fill="none" stroke="#728095" stroke-width="1.6" id="geom-6-1"/>
+    </g>
+    <g id="geometry-object-7" transform="translate(48.467595)">
+      <rect x="597" y="202" width="61" height="94" fill="#edf3fc" id="geom-7-0"/>
+      <path d="m 628,296 h -31 v -94 h 61 v 94 h -16" fill="none" stroke="#728095" stroke-width="1.6" id="geom-7-1"/>
+    </g>
+    <g id="geometry-object-8" transform="translate(48.467595)">
+      <rect x="658" y="202" width="64" height="94" fill="#edf3fc" id="geom-8-0"/>
+      <path d="m 699,296 h -41 v -94 h 64 v 94 h -9" fill="none" stroke="#728095" stroke-width="1.6" id="geom-8-1"/>
+    </g>
+    <g id="geometry-object-9" transform="translate(48.467595)">
+      <rect x="722" y="202" width="73" height="94" fill="#edf3fc" id="geom-9-0"/>
+      <path d="m 751,296 h -29 v -94 h 73 v 94 h -30" fill="none" stroke="#728095" stroke-width="1.6" id="geom-9-1"/>
+    </g>
+    <g id="geometry-object-10" transform="translate(48.467595)">
+      <rect x="795" y="202" width="76" height="94" fill="#edf3fc" id="geom-10-0"/>
+      <path d="m 839,296 h -44 v -94 h 77.53241 v 94 H 853" fill="none" stroke="#728095" stroke-width="1.6" id="geom-10-1"/>
+    </g>
+    <g id="geometry-object-11">
+      <rect x="1014" y="202" width="53" height="94" fill="#edf3fc" id="geom-11-0"/>
+      <path d="M 1037 296 H 1014 V 202 H 1067 V 296 H 1051" fill="none" stroke="#728095" stroke-width="1.6" id="geom-11-1"/>
+    </g>
+    <g id="geometry-object-12">
+      <rect x="1067" y="202" width="48" height="94" fill="#edf3fc" id="geom-12-0"/>
+      <path d="M 1085 296 H 1067 V 202 H 1115 V 296 H 1099" fill="none" stroke="#728095" stroke-width="1.6" id="geom-12-1"/>
+    </g>
+    <g id="geometry-object-13">
+      <rect x="1115" y="202" width="45" height="94" fill="#edf3fc" id="geom-13-0"/>
+      <path d="M 1133 296 H 1115 V 202 H 1160 V 296 H 1147" fill="none" stroke="#728095" stroke-width="1.6" id="geom-13-1"/>
+    </g>
+    <g id="geometry-object-14">
+      <rect x="40" y="344" width="68" height="88" fill="#edf3fc" id="geom-14-0"/>
+      <path d="M 85 344 H 108 V 432 H 40 V 344 H 71" fill="none" stroke="#728095" stroke-width="1.6" id="geom-14-1"/>
+    </g>
+    <g id="geometry-object-15">
+      <rect x="108" y="344" width="55" height="88" fill="#edf3fc" id="geom-15-0"/>
+      <path d="M 144 344 H 163 V 432 H 108 V 344 H 130" fill="none" stroke="#728095" stroke-width="1.6" id="geom-15-1"/>
+    </g>
+    <g id="geometry-object-16">
+      <rect x="163" y="344" width="61" height="88" fill="#edf3fc" id="geom-16-0"/>
+      <path d="M 201 344 H 224 V 432 H 163 V 344 H 187" fill="none" stroke="#728095" stroke-width="1.6" id="geom-16-1"/>
+    </g>
+    <g id="geometry-object-17">
+      <rect x="224" y="344" width="57" height="88" fill="#edf3fc" id="geom-17-0"/>
+      <path d="M 260 344 H 281 V 432 H 224 V 344 H 246" fill="none" stroke="#728095" stroke-width="1.6" id="geom-17-1"/>
+    </g>
+    <g id="geometry-object-18">
+      <rect x="281" y="344" width="62" height="88" fill="#edf3fc" id="geom-18-0"/>
+      <path d="M 315 344 H 343 V 432 H 281 V 344 H 301" fill="none" stroke="#728095" stroke-width="1.6" id="geom-18-1"/>
+    </g>
+    <g id="geometry-object-19">
+      <rect x="343" y="344" width="56" height="88" fill="#edf3fc" id="geom-19-0"/>
+      <path d="M 377 344 H 399 V 432 H 343 V 344 H 363" fill="none" stroke="#728095" stroke-width="1.6" id="geom-19-1"/>
+    </g>
+    <g id="geometry-object-20">
+      <rect x="399" y="344" width="56" height="88" fill="#edf3fc" id="geom-20-0"/>
+      <path d="M 437 344 H 455 V 432 H 399 V 344 H 423" fill="none" stroke="#728095" stroke-width="1.6" id="geom-20-1"/>
+    </g>
+    <g id="geometry-object-21">
+      <rect x="455" y="344" width="60" height="88" fill="#edf3fc" id="geom-21-0"/>
+      <path d="M 494 344 H 515 V 432 H 455 V 344 H 480" fill="none" stroke="#728095" stroke-width="1.6" id="geom-21-1"/>
+    </g>
+    <g id="geometry-object-22">
+      <rect x="515" y="344" width="61" height="88" fill="#edf3fc" id="geom-22-0"/>
+      <path d="M 554 344 H 576 V 432 H 515 V 344 H 540" fill="none" stroke="#728095" stroke-width="1.6" id="geom-22-1"/>
+    </g>
+    <g id="geometry-object-23">
+      <rect x="576" y="344" width="65" height="88" fill="#edf3fc" id="geom-23-0"/>
+      <path d="M 611 344 H 641 V 432 H 576 V 344 H 597" fill="none" stroke="#728095" stroke-width="1.6" id="geom-23-1"/>
+    </g>
+    <g id="geometry-object-24">
+      <rect x="641" y="344" width="66" height="88" fill="#edf3fc" id="geom-24-0"/>
+      <path d="M 681 344 H 707 V 432 H 641 V 344 H 667" fill="none" stroke="#728095" stroke-width="1.6" id="geom-24-1"/>
+    </g>
+    <g id="geometry-object-25">
+      <rect x="707" y="344" width="62" height="88" fill="#edf3fc" id="geom-25-0"/>
+      <path d="M 746 344 H 769 V 432 H 707 V 344 H 732" fill="none" stroke="#728095" stroke-width="1.6" id="geom-25-1"/>
+    </g>
+    <g id="geometry-object-26">
+      <rect x="769" y="344" width="63" height="88" fill="#edf3fc" id="geom-26-0"/>
+      <path d="M 812 344 H 832 V 432 H 769 V 344 H 798" fill="none" stroke="#728095" stroke-width="1.6" id="geom-26-1"/>
+    </g>
+    <g id="geometry-object-27">
+      <rect x="832" y="344" width="58" height="88" fill="#edf3fc" id="geom-27-0"/>
+      <path d="M 868 344 H 890 V 432 H 832 V 344 H 854" fill="none" stroke="#728095" stroke-width="1.6" id="geom-27-1"/>
+    </g>
+    <g id="geometry-object-28">
+      <rect x="890" y="344" width="62" height="88" fill="#edf3fc" id="geom-28-0"/>
+      <path d="M 927 344 H 952 V 432 H 890 V 344 H 913" fill="none" stroke="#728095" stroke-width="1.6" id="geom-28-1"/>
+    </g>
+    <g id="geometry-object-29">
+      <rect x="952" y="344" width="81" height="88" fill="#edf3fc" id="geom-29-0"/>
+      <path d="M 993 344 H 1033 V 432 H 952 V 344 H 979" fill="none" stroke="#728095" stroke-width="1.6" id="geom-29-1"/>
+    </g>
+    <g id="geometry-object-30">
+      <rect x="1033" y="344" width="68" height="88" fill="#edf3fc" id="geom-30-0"/>
+      <path d="M 1086 344 H 1101 V 432 H 1033 V 344 H 1072" fill="none" stroke="#728095" stroke-width="1.6" id="geom-30-1"/>
+    </g>
+    <g id="geometry-object-31">
+      <rect x="1101" y="344" width="59" height="88" fill="#edf3fc" id="geom-31-0"/>
+      <path d="M 1140 344 H 1160 V 432 H 1101 V 344 H 1126" fill="none" stroke="#728095" stroke-width="1.6" id="geom-31-1"/>
+    </g>
+    <path d="m 1014,202 v 94 H 921 L 920.80001,201.81342 1014,202 h 146 V 432 H 40 V 344 H 10.603478 V 296 H 75.28926 l 1.4e-5,-3.87464 -38.710061,-10e-6 -0.02527,-83.14051 H 75.289265 L 76,26 h 177 v 175.2 h 11.12152 v 8.05768 h 34.75972 V 201.2 l 4.60648,0.009 v 90.76427 H 264.12153 V 296 h 136.4025 V 266.35927 H 309.8336 V 201.209 l 610.96641,0.60442" fill="#ffffff" stroke="#34455b" stroke-width="3" id="building-outline" style="fill:none"/>
+  </g>
+  <g id="labels" style="display:inline">
+    <text x="50.12957" y="392.59335" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan id="tspan10" x="50.12957" y="392.59335" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717">Б-635а</tspan></text>
+    <text x="111.62957" y="392.59335" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="111.62957" y="392.59335" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan75">Б-635</tspan></text>
+    <text x="173.2963" y="392.59332" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="173.2963" y="392.59332" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan76">Б-633</tspan></text>
+    <text x="232.24963" y="392.60001" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="232.24963" y="392.60001" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan77">Б-631</tspan></text>
+    <text x="293.1492" y="392.60001" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="293.1492" y="392.60001" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan78">Б-629</tspan></text>
+    <text x="350.88962" y="392.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="350.88962" y="392.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan79">Б-627</tspan></text>
+    <text x="407.28961" y="392.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="407.28961" y="392.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan80">Б-625</tspan></text>
+    <text x="464.86963" y="392.67331" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="464.86963" y="392.67331" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan81">Б-623</tspan></text>
+    <text x="525.32294" y="392.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="525.32294" y="392.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan81-4">Б-621</tspan></text>
+    <text x="589.61627" y="392.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="589.61627" y="392.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan82">Б-617</tspan></text>
+    <text x="655.43585" y="392.60001" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="655.43585" y="392.60001" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan82-9">Б-615</tspan></text>
+    <text x="719.01587" y="392.59332" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="719.01587" y="392.59332" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan82-9-9">Б-613</tspan></text>
+    <text x="781.46924" y="392.60001" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="781.46924" y="392.60001" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan82-9-9-7">Б-611</tspan></text>
+    <text x="843.26251" y="392.60001" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="843.26251" y="392.60001" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan82-9-9-7-1">Б-609</tspan></text>
+    <text x="900.63629" y="392.66666" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="900.63629" y="392.66666" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan83">Б-607</tspan></text>
+    <text x="972.53632" y="392.66666" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="972.53632" y="392.66666" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84">Б-605</tspan></text>
+    <text x="1046.6163" y="392.65997" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="1046.6163" y="392.65997" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1">Б-603</tspan></text>
+    <text x="1110.0696" y="392.66666" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="1110.0696" y="392.66666" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5">Б-601</tspan></text>
+    <text x="1118.3629" y="253.66664" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="1118.3629" y="253.66664" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0">Б-600</tspan></text>
+    <text x="1070.4763" y="253.66664" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="1070.4763" y="253.66664" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6">Б-602</tspan></text>
+    <text x="1020.1696" y="253.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="1020.1696" y="253.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7">Б-604</tspan></text>
+    <text x="860.81055" y="253.66664" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="860.81055" y="253.66664" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3">Б-612</tspan></text>
+    <text x="788.0368" y="253.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="788.0368" y="253.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9">Б-614</tspan></text>
+    <text x="719.21014" y="253.59999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="719.21014" y="253.59999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2">Б-616</tspan></text>
+    <text x="656.88348" y="253.59999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8-0" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="656.88348" y="253.59999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2-3">Б-618</tspan></text>
+    <text x="603.1972" y="253.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8-0-8" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="603.1972" y="253.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2-3-2">Б-620</tspan></text>
+    <text x="550.11139" y="253.67999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8-0-1-9-3" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="550.11139" y="253.67999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2-3-2-4-5">Б-622</tspan></text>
+    <text x="99.137978" y="118.27998" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8-0-1-9-3-5" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="99.137978" y="118.27998" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2-3-2-4-5-1">Б-636</tspan></text>
+    <text x="187.1963" y="118.19999" font-size="17px" text-anchor="middle" font-family="Arial" fill="#24445c" id="label-6-6-5-6-8-9-1-3-0-8-3-2-5-0-6-2-3-0-7-2-4-1-7-9-8-0-1-9-3-5-1" style="font-size:13.3333px;text-align:start;text-anchor:start;display:inline"><tspan x="187.1963" y="118.19999" style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:13.3333px;font-family:Rubik,Arial,sans-serif;fill:#485e6e;fill-opacity:0.74717" id="tspan84-1-5-0-6-7-3-9-2-3-2-4-5-1-5">Б-634</tspan></text>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886275" id="g13" transform="matrix(1.5,0,0,1.4999877,494.63651,231.00027)">
+      <path d="M 10,22 V 15 H 8 V 9 Q 8,8.17 8.59,7.59 9.18,7.01 10,7 h 4 Q 14.83,7 15.41,7.59 15.99,8.18 16,9 v 6 h -2 v 7 z M 12,6 Q 11.18,6 10.59,5.41 10,4.82 10,4 10,3.17 10.59,2.59 11.18,2.01 12,2 12.82,1.99 13.41,2.59 14,3.19 14,4 14,4.82 13.41,5.41 12.82,6 12,6 Z" id="path1" style="fill:#a3d4d3;fill-opacity:0.886275"/>
+    </g>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886275" id="g14" transform="matrix(1.5,0,0,1.4999877,440.4676,231.00027)">
+      <path d="M 10,22 V 16 H 7 L 10.05,8.3 Q 10.3,7.7 10.83,7.35 11.36,7 12,7 12.64,7 13.18,7.35 13.72,7.7 13.95,8.3 L 17,16 h -3 v 6 z M 10.59,5.41 Q 10,4.82 10,4 10,3.17 10.59,2.59 11.18,2.01 12,2 12.82,1.99 13.41,2.59 14,3.19 14,4 14,4.82 13.41,5.41 12.82,6 12,6 11.18,6 10.59,5.41 Z" id="path1-2" style="fill:#a3d4d3;fill-opacity:0.886275"/>
+    </g>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886792" id="g15" transform="translate(47.610788,217.90568)">
+      <path d="m 5.0000004,19.999995 h 3 v -4 h 1 v -2.5 q 0,-0.83 -0.59,-1.41 -0.59,-0.58 -1.41,-0.59 h -1 q -0.82,0 -1.41,0.59 -0.59,0.59 -0.59,1.41 v 2.5 h 1 z m 2.39,-9.86 q 0.36,-0.3699998 0.36,-0.8899998 0,-0.53 -0.36,-0.89 -0.36,-0.36 -0.89,-0.36 -0.53,0 -0.89,0.36 -0.36,0.36 -0.36,0.89 0,0.52 0.36,0.8899998 0.36,0.37 0.89,0.36 0.53,0 0.89,-0.36 z M 11,12.999995 h 5 L 13.5,8.9999952 Z m 2.5,6 2.5,-4 h -5 z m -10.4999996,4 q -0.83,0 -1.41,-0.59 -0.58,-0.59 -0.59,-1.41 V 6.9999952 q 0,-0.83 0.59,-1.41 0.59,-0.58 1.41,-0.59 H 17 q 0.83,0 1.41,0.59 0.58,0.59 0.59,1.41 V 20.999995 q 0,0.82 -0.59,1.41 -0.59,0.59 -1.41,0.59 z m 0,-2 H 17 V 6.9999952 H 3.0000004 Z m 0,0 V 6.9999952 Z" id="path1-6" style="fill:#a3d4d3;fill-opacity:0.886792"/>
+    </g>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886792" id="g15-7" transform="translate(46.610796,257.14181)">
+      <path d="m 5.9999975,18.75 h 3 v -4 h 1 v -2.5 q 0,-0.83 -0.59,-1.41 -0.59,-0.58 -1.41,-0.59 h -1 q -0.82,0 -1.41,0.59 -0.59,0.59 -0.59,1.41 v 2.5 h 1 z m 2.39,-9.8599997 q 0.36,-0.37 0.36,-0.89 0,-0.53 -0.36,-0.89 -0.36,-0.36 -0.89,-0.36 -0.53,0 -0.89,0.36 -0.36,0.36 -0.36,0.89 0,0.52 0.36,0.89 0.36,0.37 0.89,0.36 0.53,0 0.89,-0.36 z M 11.999997,11.75 h 5 l -2.5,-3.9999997 z m 2.5,6 2.5,-4 h -5 z m -10.4999995,4 q -0.83,0 -1.41,-0.59 -0.58,-0.59 -0.59,-1.41 V 5.7500003 q 0,-0.83 0.59,-1.41 0.59,-0.58 1.41,-0.59 H 17.999997 q 0.83,0 1.41,0.59 0.58,0.59 0.59,1.41 V 19.75 q 0,0.82 -0.59,1.41 -0.59,0.59 -1.41,0.59 z m 0,-2 H 17.999997 V 5.7500003 H 3.9999975 Z m 0,0 V 5.7500003 Z" id="path1-6-6" style="fill:#a3d4d3;fill-opacity:0.886792"/>
+    </g>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886792" id="g15-9" transform="translate(269.79999,219.50583)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6-2" style="fill:#a3d4d3;fill-opacity:0.886792"/>
+    </g>
+    <g style="display:inline;fill:#a3d4d3;fill-opacity:0.886792" id="g15-7-7" transform="translate(269.8,257.8918)">
+      <path d="m 7,18 h 3 v -4 h 1 V 11.5 Q 11,10.67 10.41,10.09 9.82,9.51 9,9.5 H 8 Q 7.18,9.5 6.59,10.09 6,10.68 6,11.5 V 14 H 7 Z M 9.39,8.14 Q 9.75,7.77 9.75,7.25 9.75,6.72 9.39,6.36 9.03,6 8.5,6 7.97,6 7.61,6.36 7.25,6.72 7.25,7.25 7.25,7.77 7.61,8.14 7.97,8.51 8.5,8.5 9.03,8.5 9.39,8.14 Z M 13,11 h 5 L 15.5,7 Z m 2.5,6 2.5,-4 H 13 Z M 5,21 Q 4.17,21 3.59,20.41 3.01,19.82 3,19 V 5 Q 3,4.17 3.59,3.59 4.18,3.01 5,3 H 19 Q 19.83,3 20.41,3.59 20.99,4.18 21,5 v 14 q 0,0.82 -0.59,1.41 Q 19.82,21 19,21 Z M 5,19 H 19 V 5 H 5 Z m 0,0 V 5 Z" id="path1-6-6-9" style="fill:#a3d4d3;fill-opacity:0.886792"/>
+    </g>
+  </g>
+  </svg>

@@ -1,0 +1,1497 @@
+{
+  "floor": 2,
+  "catalog": {
+    "imageUrl": "/maps/floor2.svg",
+    "width": 800,
+    "height": 1280
+  },
+  "rooms_upsert": [
+    {
+      "number": "stairs2-west",
+      "name": "Лестница A",
+      "type": "Лестница",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b217",
+      "name": "Б217",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b218",
+      "name": "Б218",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b210",
+      "name": "Б210",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b209",
+      "name": "Б209",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b208",
+      "name": "Б208",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b204",
+      "name": "Б204",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b219",
+      "name": "Б219",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "stairs2-main",
+      "name": "Основная лестница",
+      "type": "Лестница",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b225",
+      "name": "Б225",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b226",
+      "name": "Б226",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b227",
+      "name": "Б227",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b228",
+      "name": "Б228",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b229",
+      "name": "Б229",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b230",
+      "name": "Б230",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b231",
+      "name": "Б231",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b232",
+      "name": "Б232",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b233",
+      "name": "Б233",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b234",
+      "name": "Б234",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b235",
+      "name": "Б235",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b240",
+      "name": "Б240",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b239",
+      "name": "Б239",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b238",
+      "name": "Б238",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b237",
+      "name": "Б237",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "b236",
+      "name": "Б236",
+      "type": "Аудитория",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "elevator2-west-2",
+      "name": "Лифт L2",
+      "type": "Лифт",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "elevator2-east-2",
+      "name": "Лифт L4",
+      "type": "Лифт",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "elevator2-west-1",
+      "name": "Лифт L1",
+      "type": "Лифт",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    },
+    {
+      "number": "elevator2-east-1",
+      "name": "Лифт L3",
+      "type": "Лифт",
+      "building": "Б",
+      "floor": 2,
+      "area": null,
+      "capacity": null
+    }
+  ],
+  "rooms_remove": [
+    "b235-south",
+    "stairs2-extra-west"
+  ],
+  "nodes_upsert": [
+    {
+      "code": "g2-330-75",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 96.774193,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-128",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 170.16129,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-260",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 284.48386,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-280",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 249.29031,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-310",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 400.0,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-365",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 510.96774,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-378",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 455.67801,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-455",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 611.04254,
+      "y": 1086.6206,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-330-500",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 510.96799,
+      "y": 863.52637,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-620-175",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 284.48401,
+      "y": 618.66669,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-620-75",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 106.77419,
+      "y": 618.66669,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-75",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 106.77419,
+      "y": 137.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-117",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 106.96774,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-620-445",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 510.96799,
+      "y": 618.66669,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-620-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61292,
+      "y": 618.66669,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-687-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61292,
+      "y": 571.20001,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-762-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61292,
+      "y": 514.20001,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-837-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61292,
+      "y": 458.20001,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-912-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61292,
+      "y": 402.20001,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-987-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61298,
+      "y": 345.20001,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-505",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 621.61298,
+      "y": 202.19829,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-295-490",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 634.75,
+      "y": 910.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-295-490-3",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 634.75,
+      "y": 1018.0,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-220-490",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 704.71362,
+      "y": 1086.3737,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-152",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 161.12903,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-187",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 221.29033,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-222",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 281.4516,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-257",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 342.61292,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-292",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 400.7742,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-327",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 461.93549,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-362",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 521.0968,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-397",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 582.25806,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-432",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 638.41937,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-1090-467",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 700.58063,
+      "y": 117.33334,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-382-260",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 284.48386,
+      "y": 963.53333,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-382-365",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 510.96774,
+      "y": 963.53333,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-422-260",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 284.48386,
+      "y": 914.86664,
+      "description": "Коридор"
+    },
+    {
+      "code": "g2-422-365",
+      "building": "Б",
+      "floor": 2,
+      "room": null,
+      "x": 510.96774,
+      "y": 914.86664,
+      "description": "Коридор"
+    },
+    {
+      "code": "stairs2-west",
+      "building": "Б",
+      "floor": 2,
+      "room": "stairs2-west",
+      "x": 400.0,
+      "y": 749.59998,
+      "description": "Лестница A"
+    },
+    {
+      "code": "b217",
+      "building": "Б",
+      "floor": 2,
+      "room": "b217",
+      "x": 96.774193,
+      "y": 987.33331,
+      "description": "Б217"
+    },
+    {
+      "code": "b218",
+      "building": "Б",
+      "floor": 2,
+      "room": "b218",
+      "x": 170.16129,
+      "y": 987.33331,
+      "description": "Б218"
+    },
+    {
+      "code": "b210",
+      "building": "Б",
+      "floor": 2,
+      "room": "b210",
+      "x": 249.29031,
+      "y": 1054.39,
+      "description": "Б210"
+    },
+    {
+      "code": "b209",
+      "building": "Б",
+      "floor": 2,
+      "room": "b209",
+      "x": 455.67801,
+      "y": 1054.3904,
+      "description": "Б209"
+    },
+    {
+      "code": "b208",
+      "building": "Б",
+      "floor": 2,
+      "room": "b208",
+      "x": 589.70929,
+      "y": 1086.6206,
+      "description": "Б208"
+    },
+    {
+      "code": "b204",
+      "building": "Б",
+      "floor": 2,
+      "room": "b204",
+      "x": 704.66132,
+      "y": 1115.8334,
+      "description": "Б204"
+    },
+    {
+      "code": "b219",
+      "building": "Б",
+      "floor": 2,
+      "room": "b219",
+      "x": 545.45929,
+      "y": 863.75,
+      "description": "Б219"
+    },
+    {
+      "code": "stairs2-main",
+      "building": "Б",
+      "floor": 2,
+      "room": "stairs2-main",
+      "x": 653.83063,
+      "y": 910.0,
+      "description": "Основная лестница"
+    },
+    {
+      "code": "b225",
+      "building": "Б",
+      "floor": 2,
+      "room": "b225",
+      "x": 106.96774,
+      "y": 101.33334,
+      "description": "Б225"
+    },
+    {
+      "code": "b226",
+      "building": "Б",
+      "floor": 2,
+      "room": "b226",
+      "x": 161.12903,
+      "y": 101.33334,
+      "description": "Б226"
+    },
+    {
+      "code": "b227",
+      "building": "Б",
+      "floor": 2,
+      "room": "b227",
+      "x": 221.29033,
+      "y": 101.33334,
+      "description": "Б227"
+    },
+    {
+      "code": "b228",
+      "building": "Б",
+      "floor": 2,
+      "room": "b228",
+      "x": 281.4516,
+      "y": 101.33334,
+      "description": "Б228"
+    },
+    {
+      "code": "b229",
+      "building": "Б",
+      "floor": 2,
+      "room": "b229",
+      "x": 342.61292,
+      "y": 101.33334,
+      "description": "Б229"
+    },
+    {
+      "code": "b230",
+      "building": "Б",
+      "floor": 2,
+      "room": "b230",
+      "x": 400.7742,
+      "y": 101.33334,
+      "description": "Б230"
+    },
+    {
+      "code": "b231",
+      "building": "Б",
+      "floor": 2,
+      "room": "b231",
+      "x": 461.93549,
+      "y": 101.33334,
+      "description": "Б231"
+    },
+    {
+      "code": "b232",
+      "building": "Б",
+      "floor": 2,
+      "room": "b232",
+      "x": 521.0968,
+      "y": 101.33334,
+      "description": "Б232"
+    },
+    {
+      "code": "b233",
+      "building": "Б",
+      "floor": 2,
+      "room": "b233",
+      "x": 582.25806,
+      "y": 101.33334,
+      "description": "Б233"
+    },
+    {
+      "code": "b234",
+      "building": "Б",
+      "floor": 2,
+      "room": "b234",
+      "x": 638.41937,
+      "y": 101.33334,
+      "description": "Б234"
+    },
+    {
+      "code": "b235",
+      "building": "Б",
+      "floor": 2,
+      "room": "b235",
+      "x": 700.58063,
+      "y": 101.33334,
+      "description": "Б235"
+    },
+    {
+      "code": "b240",
+      "building": "Б",
+      "floor": 2,
+      "room": "b240",
+      "x": 650.96771,
+      "y": 571.20001,
+      "description": "Б240"
+    },
+    {
+      "code": "b239",
+      "building": "Б",
+      "floor": 2,
+      "room": "b239",
+      "x": 650.96771,
+      "y": 514.20001,
+      "description": "Б239"
+    },
+    {
+      "code": "b238",
+      "building": "Б",
+      "floor": 2,
+      "room": "b238",
+      "x": 650.96771,
+      "y": 458.20001,
+      "description": "Б238"
+    },
+    {
+      "code": "b237",
+      "building": "Б",
+      "floor": 2,
+      "room": "b237",
+      "x": 650.96771,
+      "y": 402.20001,
+      "description": "Б237"
+    },
+    {
+      "code": "b236",
+      "building": "Б",
+      "floor": 2,
+      "room": "b236",
+      "x": 650.96802,
+      "y": 345.20001,
+      "description": "Б236"
+    },
+    {
+      "code": "elevator2-west-2",
+      "building": "Б",
+      "floor": 2,
+      "room": "elevator2-west-2",
+      "x": 253.51614,
+      "y": 963.53333,
+      "description": "Лифт L2"
+    },
+    {
+      "code": "elevator2-east-2",
+      "building": "Б",
+      "floor": 2,
+      "room": "elevator2-east-2",
+      "x": 543.22583,
+      "y": 963.53333,
+      "description": "Лифт L4"
+    },
+    {
+      "code": "elevator2-west-1",
+      "building": "Б",
+      "floor": 2,
+      "room": "elevator2-west-1",
+      "x": 253.51614,
+      "y": 914.86664,
+      "description": "Лифт L1"
+    },
+    {
+      "code": "elevator2-east-1",
+      "building": "Б",
+      "floor": 2,
+      "room": "elevator2-east-1",
+      "x": 543.22583,
+      "y": 914.86664,
+      "description": "Лифт L3"
+    }
+  ],
+  "nodes_remove": [
+    "b235-south",
+    "g2-330-175",
+    "g2-330-445",
+    "g2-330-490",
+    "g2-516-310",
+    "stairs2-extra-west"
+  ],
+  "edges_upsert": [
+    {
+      "from": "g2-330-75",
+      "to": "g2-330-128",
+      "length": 3.41250001,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-280",
+      "to": "g2-330-310",
+      "length": 7.00800058,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-175",
+      "to": "g2-620-75",
+      "length": 8.26350663,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-75",
+      "to": "g2-1090-75",
+      "length": 27.07500094,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-1090-75",
+      "to": "g2-1090-117",
+      "length": 1.125036,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-445",
+      "to": "g2-620-505",
+      "length": 5.14498925,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-505",
+      "to": "g2-687-505",
+      "length": 2.67000075,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-687-505",
+      "to": "g2-762-505",
+      "length": 3.20625,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-762-505",
+      "to": "g2-837-505",
+      "length": 3.15,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-837-505",
+      "to": "g2-912-505",
+      "length": 3.15,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-912-505",
+      "to": "g2-987-505",
+      "length": 3.20625,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-987-505",
+      "to": "g2-1090-505",
+      "length": 8.04384675,
+      "type": "corridor"
+    },
+    {
+      "from": "stairs2-west",
+      "to": "g2-330-310",
+      "length": 15.09750113,
+      "type": "door"
+    },
+    {
+      "from": "b217",
+      "to": "g2-330-75",
+      "length": 1.72500131,
+      "type": "door"
+    },
+    {
+      "from": "b218",
+      "to": "g2-330-128",
+      "length": 1.72500131,
+      "type": "door"
+    },
+    {
+      "from": "b210",
+      "to": "g2-330-280",
+      "length": 2.0469375,
+      "type": "door"
+    },
+    {
+      "from": "b209",
+      "to": "g2-330-378",
+      "length": 2.04696,
+      "type": "door"
+    },
+    {
+      "from": "b208",
+      "to": "g2-330-455",
+      "length": 0.99199613,
+      "type": "door"
+    },
+    {
+      "from": "b204",
+      "to": "g2-220-490",
+      "length": 1.65710991,
+      "type": "door"
+    },
+    {
+      "from": "b219",
+      "to": "g2-330-500",
+      "length": 1.60389478,
+      "type": "door"
+    },
+    {
+      "from": "stairs2-main",
+      "to": "g2-295-490",
+      "length": 0.8872493,
+      "type": "door"
+    },
+    {
+      "from": "b225",
+      "to": "g2-1090-117",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-117",
+      "to": "g2-1090-152",
+      "length": 2.51849998,
+      "type": "corridor"
+    },
+    {
+      "from": "b226",
+      "to": "g2-1090-152",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-152",
+      "to": "g2-1090-187",
+      "length": 2.79750045,
+      "type": "corridor"
+    },
+    {
+      "from": "b227",
+      "to": "g2-1090-187",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-187",
+      "to": "g2-1090-222",
+      "length": 2.79749905,
+      "type": "corridor"
+    },
+    {
+      "from": "b228",
+      "to": "g2-1090-222",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-222",
+      "to": "g2-1090-257",
+      "length": 2.84400138,
+      "type": "corridor"
+    },
+    {
+      "from": "b229",
+      "to": "g2-1090-257",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-257",
+      "to": "g2-1090-292",
+      "length": 2.70449952,
+      "type": "corridor"
+    },
+    {
+      "from": "b230",
+      "to": "g2-1090-292",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-292",
+      "to": "g2-1090-327",
+      "length": 2.84399999,
+      "type": "corridor"
+    },
+    {
+      "from": "b231",
+      "to": "g2-1090-327",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-327",
+      "to": "g2-1090-362",
+      "length": 2.75100092,
+      "type": "corridor"
+    },
+    {
+      "from": "b232",
+      "to": "g2-1090-362",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-362",
+      "to": "g2-1090-397",
+      "length": 2.84399859,
+      "type": "corridor"
+    },
+    {
+      "from": "b233",
+      "to": "g2-1090-397",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-397",
+      "to": "g2-1090-432",
+      "length": 2.61150091,
+      "type": "corridor"
+    },
+    {
+      "from": "b234",
+      "to": "g2-1090-432",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-432",
+      "to": "g2-1090-467",
+      "length": 2.89049859,
+      "type": "corridor"
+    },
+    {
+      "from": "b235",
+      "to": "g2-1090-467",
+      "length": 0.9,
+      "type": "door"
+    },
+    {
+      "from": "g2-1090-467",
+      "to": "g2-1090-505",
+      "length": 6.02256754,
+      "type": "corridor"
+    },
+    {
+      "from": "b240",
+      "to": "g2-687-505",
+      "length": 1.36499773,
+      "type": "door"
+    },
+    {
+      "from": "b239",
+      "to": "g2-762-505",
+      "length": 1.36499773,
+      "type": "door"
+    },
+    {
+      "from": "b238",
+      "to": "g2-837-505",
+      "length": 1.36499773,
+      "type": "door"
+    },
+    {
+      "from": "b237",
+      "to": "g2-912-505",
+      "length": 1.36499773,
+      "type": "door"
+    },
+    {
+      "from": "b236",
+      "to": "g2-987-505",
+      "length": 1.36500936,
+      "type": "door"
+    },
+    {
+      "from": "elevator2-west-2",
+      "to": "g2-382-260",
+      "length": 1.43999898,
+      "type": "door"
+    },
+    {
+      "from": "g2-382-260",
+      "to": "g2-330-260",
+      "length": 3.06375019,
+      "type": "corridor"
+    },
+    {
+      "from": "elevator2-east-2",
+      "to": "g2-382-365",
+      "length": 1.50000118,
+      "type": "door"
+    },
+    {
+      "from": "g2-382-365",
+      "to": "g2-330-365",
+      "length": 3.06375019,
+      "type": "corridor"
+    },
+    {
+      "from": "elevator2-west-1",
+      "to": "g2-422-260",
+      "length": 1.43999898,
+      "type": "door"
+    },
+    {
+      "from": "g2-422-260",
+      "to": "g2-330-260",
+      "length": 5.8012515,
+      "type": "corridor"
+    },
+    {
+      "from": "elevator2-east-1",
+      "to": "g2-422-365",
+      "length": 1.50000118,
+      "type": "door"
+    },
+    {
+      "from": "g2-422-365",
+      "to": "g2-330-365",
+      "length": 5.8012515,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-295-490-3",
+      "to": "g2-295-490",
+      "length": 6.075,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-295-490-3",
+      "to": "g2-220-490",
+      "length": 5.03744873,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-310",
+      "to": "g2-330-378",
+      "length": 2.58902746,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-378",
+      "to": "g2-330-365",
+      "length": 2.57097245,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-295-490-3",
+      "to": "g2-330-365",
+      "length": 5.75587509,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-422-365",
+      "to": "g2-330-500",
+      "length": 2.88789019,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-455",
+      "to": "g2-295-490-3",
+      "length": 4.01424644,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-500",
+      "to": "g2-620-445",
+      "length": 13.773357,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-175",
+      "to": "g2-422-260",
+      "length": 16.66124719,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-620-175",
+      "to": "g2-620-445",
+      "length": 10.53150507,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-128",
+      "to": "g2-330-280",
+      "length": 3.67949943,
+      "type": "corridor"
+    },
+    {
+      "from": "stairs1-west",
+      "to": "stairs2-west",
+      "length": 12,
+      "type": "stairs"
+    },
+    {
+      "from": "elevator1-west-1",
+      "to": "elevator2-west-1",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator1-west-2",
+      "to": "elevator2-west-2",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator1-east-1",
+      "to": "elevator2-east-1",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator1-east-2",
+      "to": "elevator2-east-2",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator2-west-1",
+      "to": "elevator3-west-1",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator2-west-2",
+      "to": "elevator3-west-2",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator2-east-1",
+      "to": "elevator3-east-1",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "elevator2-east-2",
+      "to": "elevator3-east-2",
+      "length": 5,
+      "type": "elevator"
+    },
+    {
+      "from": "stairs1-main",
+      "to": "stairs2-main",
+      "length": 12,
+      "type": "stairs"
+    },
+    {
+      "from": "stairs2-main",
+      "to": "stairs3-west",
+      "length": 12,
+      "type": "stairs"
+    }
+  ],
+  "edges_remove": [
+    {
+      "from": "g2-330-128",
+      "to": "g2-330-175",
+      "length": 2.82,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-175",
+      "to": "g2-330-260",
+      "length": 5.1,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-260",
+      "to": "g2-330-280",
+      "length": 1.2,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-310",
+      "to": "g2-330-365",
+      "length": 3.3,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-378",
+      "to": "g2-330-445",
+      "length": 4.02,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-445",
+      "to": "g2-330-455",
+      "length": 0.6,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-455",
+      "to": "g2-330-490",
+      "length": 2.1,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-490",
+      "to": "g2-330-500",
+      "length": 0.6,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-175",
+      "to": "g2-620-175",
+      "length": 17.4,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-310",
+      "to": "g2-516-310",
+      "length": 11.16,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-445",
+      "to": "g2-620-445",
+      "length": 17.4,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-330-490",
+      "to": "g2-295-490",
+      "length": 2.1,
+      "type": "corridor"
+    },
+    {
+      "from": "g2-295-490",
+      "to": "g2-220-490",
+      "length": 4.5,
+      "type": "corridor"
+    },
+    {
+      "from": "stairs2-extra-west",
+      "to": "g2-295-490",
+      "length": 0.6,
+      "type": "door"
+    },
+    {
+      "from": "b237",
+      "to": "g2-837-505",
+      "length": 0.8999999999999999,
+      "type": "door"
+    },
+    {
+      "from": "b236",
+      "to": "g2-912-505",
+      "length": 0.8999999999999999,
+      "type": "door"
+    },
+    {
+      "from": "b235-south",
+      "to": "g2-987-505",
+      "length": 0.8999999999999999,
+      "type": "door"
+    },
+    {
+      "from": "elevator2-west-1",
+      "to": "g2-382-260",
+      "length": 1.44,
+      "type": "door"
+    },
+    {
+      "from": "elevator2-east-1",
+      "to": "g2-382-365",
+      "length": 1.5,
+      "type": "door"
+    },
+    {
+      "from": "elevator2-west-2",
+      "to": "g2-422-260",
+      "length": 1.44,
+      "type": "door"
+    },
+    {
+      "from": "elevator2-east-2",
+      "to": "g2-422-365",
+      "length": 1.5,
+      "type": "door"
+    }
+  ],
+  "renamed_identifiers": {
+    "b235-south": "b236",
+    "b236": "b237",
+    "b237": "b238",
+    "elevator2-west-1": "elevator2-west-2",
+    "elevator2-west-2": "elevator2-west-1",
+    "elevator2-east-1": "elevator2-east-2",
+    "elevator2-east-2": "elevator2-east-1",
+    "stairs2-extra-west": "stairs2-main"
+  },
+  "font_size_top_floors": "11px"
+}

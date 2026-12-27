@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b41"><title>МИСИС · Навигатор корпуса Б</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/navigator.css?v=2"><script type="module" src="/assets/navigator.js?v=2"></script></head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">м</span><span>МИСИС<span class="brand-caption">НАВИГАТОР КОРПУСА Б</span></span></a>
+    <div class="sidebar-heading"><span class="eyebrow">ВХОД · АУДИТОРИИ · БИБЛИОТЕКА</span><h1>Найдём дорогу.</h1><p>От гардероба до десятого этажа. Выберите начало и конец пути.</p></div>
+    <form id="route-form">
+      <div class="route-fields">
+        <div class="field search-field"><label for="from-input"><span class="field-dot start-dot">А</span>Откуда</label><input id="from-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="from-results" placeholder="Например, гардероб или этаж 2" autocomplete="off" required><div id="from-results" class="search-results" role="listbox" aria-label="Варианты начала маршрута" hidden></div></div>
+        <button id="swap" type="button" class="swap-button" aria-label="Поменять начало и конец местами">⇅</button>
+        <div class="field search-field"><label for="to-input"><span class="field-dot end-dot">Б</span>Куда</label><input id="to-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="to-results" placeholder="Например, Б1036 или библиотека" autocomplete="off" required><div id="to-results" class="search-results" role="listbox" aria-label="Варианты конца маршрута" hidden></div></div>
+      </div>
+      <p class="search-help">Слова можно вводить в любом порядке.</p>
+      <fieldset id="travel-choice" class="travel-choice" hidden><legend>Как перейти между этажами?</legend><div class="travel-options"><label><input type="radio" name="travel-mode" value="stairs"><span>По лестнице</span></label><label><input type="radio" name="travel-mode" value="elevator"><span>На лифте</span></label></div></fieldset>
+      <button id="build-route" class="primary-button" type="submit" disabled>Построить маршрут</button>
+    </form>
+    <div class="map-pick"><span>Нажатие на карту задаёт:</span><div class="segmented" role="group" aria-label="Выбор точки"><button id="pick-from" aria-pressed="false" type="button">Откуда</button><button id="pick-to" aria-pressed="true" type="button">Куда</button></div></div>
+    <p id="status" class="status" role="status" aria-live="polite">Загружаем карту…</p>
+    <section id="route-result" class="route-result" aria-label="Ваш маршрут" hidden><div class="result-top"><span class="eyebrow">ВАШ МАРШРУТ</span><button id="clear-route" class="text-button" type="button">Сбросить</button></div><p id="route-summary" class="route-summary"></p><ol id="route-steps" class="route-steps"></ol><p class="route-note">Нажмите на этаж в маршруте, чтобы посмотреть его участок.</p></section>
+    <div class="sidebar-bottom"><span class="building-icon">Б</span><div><strong>Корпус Б</strong><span>Этажи −1, 1–10 · учебный проект</span></div></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumb">Карта кампуса <span>/</span><strong>Корпус Б</strong></div><a class="api-link" href="/database">Данные и маршруты</a><a class="api-link" href="/docs" target="_blank" rel="noopener">API</a></header>
+    <section class="workspace" aria-labelledby="map-title">
+      <div class="map-heading"><div><span class="eyebrow">КОРПУС Б · НАВИГАЦИЯ ПО ЗДАНИЮ</span><h2 id="map-title">1 этаж<span class="title-dot">.</span></h2></div><span id="floor-description" class="floor-description">Вход и библиотека</span></div>
+      <nav id="floor-tabs" class="floor-tabs" aria-label="Этажи корпуса"></nav>
+      <nav id="route-floors" class="route-floors" aria-label="Этажи построенного маршрута" hidden></nav>
+      <div class="map-card"><div class="map-card-top"><div><span class="map-card-label">СХЕМА ЭТАЖА</span><span id="floor-chip" class="floor-chip">Б / 01</span></div><span class="map-hint">Выберите точку на схеме или введите название</span></div>
+        <div id="map-container" class="map-container"><svg id="map-svg" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Интерактивная карта"><image id="floor-image" x="0" y="0" preserveAspectRatio="none"/><g id="location-layer"></g><g id="route-layer" pointer-events="none"></g></svg></div>
+        <div class="map-toolbar"><span id="map-pan-hint" class="pan-hint">Перетаскивайте фон для перемещения</span><div class="zoom-controls" role="group" aria-label="Масштаб карты"><button id="zoom-out" type="button" aria-label="Уменьшить карту">−</button><span id="zoom-value">100%</span><button id="zoom-in" type="button" aria-label="Увеличить карту">+</button><button id="fit-map" type="button" aria-label="Показать весь этаж">⤢</button></div></div>
+      </div>
+      <div class="map-footer"><div class="legend"><span><i class="legend-room"></i>Аудитория</span><span><i class="legend-route"></i>Маршрут</span><span><i class="legend-stairs"></i>Лестница</span><span><i class="legend-lift"></i>Лифт</span></div><span id="location-count" class="floor-only"></span></div>
+      <div class="notes-row"><p id="plan-note">Планы оцифрованы по предоставленным схемам. Увеличьте карту для выбора небольших помещений.</p><details class="source-details"><summary>Исходная схема</summary><a id="source-link" target="_blank" rel="noopener">Открыть изображение</a></details></div>
+    </section>
+  </main>
+  <noscript>Для поиска маршрутов включите JavaScript. Статичные планы доступны по адресам /maps/floor1.svg и /maps/floor3.svg.</noscript>
+</body></html>
+
+

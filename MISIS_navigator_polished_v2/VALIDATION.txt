@@ -1,0 +1,21 @@
+Validation — UI/UX polishing
+============================
+PASS: npm run build (TypeScript + Vite 8.4.2).
+PASS: 9 automated Node tests. Actual packaged graph: 9000 routes, 3 modes;
+      checked coverage and type of every inter-floor edge and ending floor.
+PASS: elevator ascent to floor 10, stair descent with transfer on floor 2,
+      descent to basement, same-floor route, unknown transfer fallback.
+PASS: camera logic tests with simulated animation frames and pointer events;
+      cursor-centered wheel zoom, clamped zoom, pan, reset, dimension switch,
+      reduced motion.
+PASS: mocked SVG renderer: floor-target labels, up/down/arrival,
+      draw-animation calls only on first visit, route clearing, reduced motion.
+PASS: smaller SVG transfer badges target the final floor; keyboard activation and
+      simulated mouse/touch taps work; drag, cancelled touch and pinch do not
+      trigger navigation; arrival labels stay passive.
+PASS: backend files, maps, DB seed, original launcher, frontend package and lock
+      verified byte-identical to MISIS_navigator_polished.zip.
+
+NOT TESTED: browser visual appearance and real pointer/touch rendering in this
+revision (local Chromium executable unavailable). Docker Desktop/Windows were not run in this environment.
+The previous working archive is preserved; no backend/data migration required.

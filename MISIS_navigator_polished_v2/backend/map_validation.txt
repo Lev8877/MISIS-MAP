@@ -1,0 +1,16 @@
+12 floors, 375 locations, 784 nodes, 851 edges.
+Floor 2: 67 nodes, 67 local edges, 11 inter-floor edges.
+Top floors: 29 labels each, uniform font 11px.
+All 784 nodes reachable from entrance-b in auto mode.
+All 784 nodes reachable from entrance-b in stairs mode.
+All 784 nodes reachable from entrance-b in elevator mode.
+b235 -> b236 (auto): 5 nodes, 16.33m, floors [2]; transitions []
+b236 -> b237 (auto): 4 nodes, 5.94m, floors [2]; transitions []
+b237 -> b238 (auto): 4 nodes, 5.88m, floors [2]; transitions []
+b204 -> b235 (auto): 16 nodes, 70.41m, floors [2]; transitions []
+cloakroom-1 -> b1120 (stairs): 30 nodes, 203.08m, floors [-1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; transitions [('stairs-1-west', 'stairs1-west'), ('stairs1-west', 'stairs2-west'), ('stairs2-main', 'stairs3-west'), ('stairs3-west', 'stairs4-west'), ('stairs4-west', 'stairs5-west'), ('stairs5-west', 'stairs6-west'), ('stairs6-west', 'stairs7-west'), ('stairs7-west', 'stairs8-west'), ('stairs8-west', 'stairs9-west'), ('stairs9-west', 'stairs10-west'), ('stairs10-west', 'stairs11-west')]
+entrance-b -> b1120 (stairs): 35 nodes, 210.97m, floors [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; transitions [('stairs1-west', 'stairs2-west'), ('stairs2-main', 'stairs3-west'), ('stairs3-west', 'stairs4-west'), ('stairs4-west', 'stairs5-west'), ('stairs5-west', 'stairs6-west'), ('stairs6-west', 'stairs7-west'), ('stairs7-west', 'stairs8-west'), ('stairs8-west', 'stairs9-west'), ('stairs9-west', 'stairs10-west'), ('stairs10-west', 'stairs11-west')]
+b320 -> b209 (stairs): 15 nodes, 53.16m, floors [3, 2]; transitions [('stairs3-west', 'stairs2-main')]
+cloakroom-1 -> b1120 (elevator): 31 nodes, 119.29m, floors [-1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; transitions [('elevator-1-east-1', 'elevator1-east-1'), ('elevator1-east-1', 'elevator2-east-1'), ('elevator2-east-1', 'elevator3-east-1'), ('elevator3-east-1', 'elevator4-east-1'), ('elevator4-east-1', 'elevator5-east-1'), ('elevator5-east-1', 'elevator6-east-1'), ('elevator6-east-1', 'elevator7-east-1'), ('elevator7-east-1', 'elevator8-east-1'), ('elevator8-east-1', 'elevator9-east-1'), ('elevator9-east-1', 'elevator10-east-1'), ('elevator10-east-1', 'elevator11-east-1')]
+b335a -> b1135a (elevator): 19 nodes, 77.31m, floors [3, 4, 5, 6, 7, 8, 9, 10, 11]; transitions [('elevator3-east-2', 'elevator4-east-2'), ('elevator4-east-2', 'elevator5-east-2'), ('elevator5-east-2', 'elevator6-east-2'), ('elevator6-east-2', 'elevator7-east-2'), ('elevator7-east-2', 'elevator8-east-2'), ('elevator8-east-2', 'elevator9-east-2'), ('elevator9-east-2', 'elevator10-east-2'), ('elevator10-east-2', 'elevator11-east-2')]
+b320 -> toilet3-women (auto): 9 nodes, 15.89m, floors [3]; transitions []

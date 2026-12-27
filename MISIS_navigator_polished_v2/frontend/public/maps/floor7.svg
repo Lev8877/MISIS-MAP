@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+
+    <rect width="800" height="440" fill="none" />
+
+    
+    <rect x="30" y="30" width="740" height="380" fill="#13263a" stroke="#587d96" stroke-width="3" />
+
+    
+    <g fill="#1c344b" stroke="#587d96" stroke-width="2">
+        <rect x="30" y="30" width="185" height="140" />
+        <rect x="215" y="30" width="185" height="140" />
+        <rect x="400" y="30" width="185" height="140" />
+        <rect x="585" y="30" width="185" height="140" />
+
+        <rect x="30" y="270" width="185" height="140" />
+        <rect x="215" y="270" width="185" height="140" />
+        <rect x="400" y="270" width="185" height="140" />
+        <rect x="585" y="270" width="185" height="140" />
+    </g>
+
+    
+    <path d="M102 170 h40 M287 170 h40              M472 170 h40 M657 170 h40              M102 270 h40 M287 270 h40              M472 270 h40 M657 270 h40" stroke="#13263a" stroke-width="6" />
+
+    
+    <g fill="#dce8f4" font-size="18" font-family="Arial" text-anchor="middle">
+        <text x="122" y="105">Б737</text>
+        <text x="307" y="105">Б736</text>
+        <text x="492" y="105">Б735</text>
+        <text x="677" y="105">Б734</text>
+
+        <text x="122" y="345">Б738</text>
+        <text x="307" y="345">Б739</text>
+        <text x="492" y="345">Б740</text>
+        <text x="677" y="345">Лестница</text>
+    </g>
+</svg>
